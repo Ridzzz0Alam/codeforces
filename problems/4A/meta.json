@@ -1,0 +1,10 @@
+{
+  "contestId": 4,
+  "index": "A",
+  "name": "A. Watermelon",
+  "url": "https://codeforces.com/problemset/problem/4/A",
+  "gym": false,
+  "timeLimit": 1000,
+  "memoryLimit": 64,
+  "interactive": false
+}

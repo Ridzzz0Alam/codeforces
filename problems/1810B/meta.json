@@ -1,0 +1,15 @@
+{
+  "contestId": 1810,
+  "index": "B",
+  "name": "B. Candies",
+  "url": "https://codeforces.com/contest/1810/problem/B",
+  "gym": false,
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "rating": 800,
+  "tags": [
+    "constructive algorithms",
+    "math",
+    "number theory"
+  ]
+}

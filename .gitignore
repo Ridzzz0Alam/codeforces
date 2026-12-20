@@ -1,0 +1,12 @@
+# build output
+a.out
+/solution
+.build/
+__pycache__/
+
+# local data
+.problemset_cache.json
+cf_config.json
+
+# created by a VS Code extension, not part of the project
+.github/modernize/

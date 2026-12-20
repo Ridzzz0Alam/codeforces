@@ -1,0 +1,16 @@
+{
+  "contestId": 1709,
+  "index": "A",
+  "name": "A. Three Doors",
+  "url": "https://codeforces.com/contest/1709/problem/A",
+  "gym": false,
+  "timeLimit": 2000,
+  "memoryLimit": 256,
+  "rating": 800,
+  "tags": [
+    "brute force",
+    "greedy",
+    "implementation",
+    "math"
+  ]
+}

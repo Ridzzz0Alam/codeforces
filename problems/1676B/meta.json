@@ -1,0 +1,15 @@
+{
+  "contestId": 1676,
+  "index": "B",
+  "name": "B. Equal Candies",
+  "url": "https://codeforces.com/contest/1676/problem/B",
+  "gym": false,
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "rating": 800,
+  "tags": [
+    "greedy",
+    "math",
+    "sortings"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "contestId": 1041,
+  "index": "A",
+  "name": "A. Heist",
+  "url": "https://codeforces.com/contest/1041/problem/A",
+  "gym": false,
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "rating": 800,
+  "tags": [
+    "greedy",
+    "implementation",
+    "sortings"
+  ]
+}

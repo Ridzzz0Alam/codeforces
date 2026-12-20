@@ -1,0 +1,13 @@
+{
+  "contestId": 2133,
+  "index": "B",
+  "name": "B. Villagers",
+  "url": "https://codeforces.com/contest/2133/problem/B",
+  "gym": false,
+  "timeLimit": 1000,
+  "memoryLimit": 256,
+  "rating": 800,
+  "tags": [
+    "greedy"
+  ]
+}
